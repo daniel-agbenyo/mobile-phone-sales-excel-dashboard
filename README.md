@@ -4,7 +4,7 @@
 
 An end-to-end Excel analytics project: cleaning a year of transaction data, building pivot-driven analysis, and delivering an interactive dashboard with business recommendations for a multi-country mobile phone retailer in Asia.
 
-![Dashboard preview](dashboard.png)
+![Dashboard preview](images/dashboard.png)
 
 ---
 
